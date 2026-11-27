@@ -29,8 +29,8 @@ Adafruit_SSD1306 display(128, 64, &Wire, -1);
 // =======================
 // REDE (WiFi)
 // =======================
-const char* WIFI_SSID = "Machado";
-const char* WIFI_PASS = "22394729Cezar@";
+const char* WIFI_SSID = "SEU_SSID";
+const char* WIFI_PASS = "SUA_SENHA";
 
 // =======================
 // AWS IoT Core (AJUSTE O ENDPOINT)
